@@ -1,0 +1,7 @@
+allure-report
+allure-results
+build
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
